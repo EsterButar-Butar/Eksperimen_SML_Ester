@@ -1,0 +1,26 @@
+digest: 59f2dca9
+name: dataset
+profile: '{"num_rows": 80000, "num_elements": 2160000}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "ID", "required": true}, {"type":
+  "long", "name": "Customer_ID", "required": true}, {"type": "long", "name": "Month",
+  "required": true}, {"type": "long", "name": "Name", "required": true}, {"type":
+  "long", "name": "Age", "required": true}, {"type": "long", "name": "SSN", "required":
+  true}, {"type": "long", "name": "Occupation", "required": true}, {"type": "long",
+  "name": "Annual_Income", "required": true}, {"type": "double", "name": "Monthly_Inhand_Salary",
+  "required": true}, {"type": "long", "name": "Num_Bank_Accounts", "required": true},
+  {"type": "long", "name": "Num_Credit_Card", "required": true}, {"type": "long",
+  "name": "Interest_Rate", "required": true}, {"type": "long", "name": "Num_of_Loan",
+  "required": true}, {"type": "long", "name": "Type_of_Loan", "required": true}, {"type":
+  "long", "name": "Delay_from_due_date", "required": true}, {"type": "long", "name":
+  "Num_of_Delayed_Payment", "required": true}, {"type": "long", "name": "Changed_Credit_Limit",
+  "required": true}, {"type": "double", "name": "Num_Credit_Inquiries", "required":
+  true}, {"type": "long", "name": "Credit_Mix", "required": true}, {"type": "long",
+  "name": "Outstanding_Debt", "required": true}, {"type": "double", "name": "Credit_Utilization_Ratio",
+  "required": true}, {"type": "long", "name": "Credit_History_Age", "required": true},
+  {"type": "long", "name": "Payment_of_Min_Amount", "required": true}, {"type": "double",
+  "name": "Total_EMI_per_month", "required": true}, {"type": "long", "name": "Amount_invested_monthly",
+  "required": true}, {"type": "long", "name": "Payment_Behaviour", "required": true},
+  {"type": "long", "name": "Monthly_Balance", "required": true}]}'
+source: '{"tags": {"mlflow.user": "hp", "mlflow.source.name": "modelling.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "6e9c797e8ad1a4376ca709169ce4881950ea375a"}}'
+source_type: code

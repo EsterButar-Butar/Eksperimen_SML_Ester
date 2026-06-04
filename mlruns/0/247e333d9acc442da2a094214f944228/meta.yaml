@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/247e333d9acc442da2a094214f944228/artifacts
+end_time: 1780589529938
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 247e333d9acc442da2a094214f944228
+run_name: enchanting-frog-568
+run_uuid: 247e333d9acc442da2a094214f944228
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780589484371
+status: 3
+tags: []
+user_id: hp
