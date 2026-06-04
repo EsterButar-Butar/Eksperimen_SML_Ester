@@ -1,0 +1,35 @@
+name: Dataset Preprocessing
+
+on:
+  push:
+
+jobs:
+
+  preprocess:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Dependencies
+        run: |
+          pip install pandas
+          pip install scikit-learn
+
+      - name: Run Preprocessing
+        run: |
+          python Membangun_model/automate_Ester.py
+
+      - name: Upload Dataset
+        uses: actions/upload-artifact@v4
+        with:
+          name: preprocessing-result
+          path: Membangun_model/credit_score_preprocessed.csv
